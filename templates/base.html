@@ -1,0 +1,19 @@
+{% load static %}<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DRX – Dara ClayHrt Dnz | Pilot &amp; PC Rents</title>
+<meta name="description" content="DRX by Dara ClayHrt Dnz: friendly game pilots and affordable PC rents. Play, grind, enjoy.">
+<meta property="og:title" content="DRX – Pilot &amp; PC Rents">
+<meta property="og:description" content="Play • Grind • Enjoy">
+<meta property="og:type" content="website">
+<meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{% static 'images/fallback.jpg' %}">
+<link rel="icon" href="{% static 'icons/favicon.svg' %}">
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+{% block content %}{% endblock %}
+<script src="{% static 'js/main.js' %}" defer></script>
+</body>
+</html>
